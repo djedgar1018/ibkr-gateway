@@ -1,0 +1,8 @@
+{
+  "name": "ibkr-gateway",
+  "version": "1.0.0",
+  "description": "IBKR Client Portal Gateway proxy for IntelliTradeAI",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {}
+}

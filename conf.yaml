@@ -1,0 +1,25 @@
+listenPort: 5000
+listenSsl: true
+sslCert: vertx/ibkr.crt
+sslKey: vertx/ibkr.key
+
+# Allow all origins for Railway internal networking
+allowedOrigins:
+  - "*"
+
+# Session management
+sessionRefreshInterval: 60
+maxSessionDuration: 7200
+
+# Logging
+log:
+  level: error
+
+# IEX/IBKR endpoint
+ibcPath: ""
+ibcIni: ""
+ibLogin: ""
+
+# Use SSO/federated login (no credentials stored here)
+use2FA: true
+paperAccount: false
